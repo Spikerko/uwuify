@@ -1,3 +1,3 @@
-# uwuify (uwufier)
+# uwuify (uwuifier)
 
 turns text into uwu text
