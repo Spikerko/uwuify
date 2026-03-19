@@ -1,9 +1,11 @@
 import { useMemo, useState } from "react";
 import { uwuify } from "./lib/uwuify";
-import ClearButton from "./components/ClearButton";
-import UwuifyButton from "./components/UwuifyButton";
-import UwuifyInput from "./components/UwuifyInput";
-import UwuifyOutput from "./components/UwuifyOutput";
+import { lazy } from 'react';
+
+const ClearButton = lazy(() => import("./components/ClearButton"));
+const UwuifyButton = lazy(() => import("./components/UwuifyButton"));
+const UwuifyInput = lazy(() => import("./components/UwuifyInput"));
+const UwuifyOutput = lazy(() => import("./components/UwuifyOutput"));
 
 export default function App() {
   const [input, setInput] = useState("");

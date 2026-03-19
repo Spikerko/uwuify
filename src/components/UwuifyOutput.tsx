@@ -1,5 +1,6 @@
-import type { ChangeEvent } from "react";
-import CopyButton from "./CopyButton";
+import { lazy } from 'react';
+
+const CopyButton = lazy(() => import("./CopyButton"));
 
 export default function UwuifyOutput(props: {
   value: string;
@@ -7,11 +8,7 @@ export default function UwuifyOutput(props: {
   onCopy: () => void;
   copyDisabled: boolean;
 }) {
-  const { value, onChange, onCopy, copyDisabled } = props;
-
-  function onTextareaChange(e: ChangeEvent<HTMLTextAreaElement>) {
-    onChange(e.target.value);
-  }
+  const { value, onCopy, copyDisabled } = props;
 
   return (
     <section className="grid gap-2">
